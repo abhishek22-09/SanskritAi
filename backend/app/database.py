@@ -175,6 +175,7 @@ def init_db() -> None:
             "Vakratunda Mahakaya": "vakratunda_mahakaya.wav",
             "Bhagavad Gita 2.47": "bhagavad_gita_2_47.wav",
             "Mahamrityunjaya Mantra": "mahamrityunjaya_mantra.wav",
+            "Saraswati Vandana": "saraswati_vandana.wav",
             "Guru Brahma Guru Vishnu": "guru_brahma.wav",
             "Bhagavad Gita 2.48": "bhagavad_gita_2_48.wav",
             "Hanuman Chalisa Opening Doha": "hanuman_chalisa_doha.wav",

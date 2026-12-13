@@ -62,7 +62,7 @@ Browser (React + TypeScript + MediaRecorder -> 16-bit WAV)
 
 ## Shloka Library & Reference Audio
 
-The database seeds **10 Sanskrit shlokas**, with **7** verified 16 kHz mono reference WAVs and **3** marked as pending (text-based practice supported for all 10). See [`backend/data/reference_audio/SOURCES.md`](backend/data/reference_audio/SOURCES.md) for source URLs and attribution.
+The database seeds **10 Sanskrit shlokas**, with **8** verified 16 kHz mono reference WAVs and **2** marked as pending (text-based practice supported for all 10). See [`backend/data/reference_audio/SOURCES.md`](backend/data/reference_audio/SOURCES.md) for source URLs and attribution.
 
 ---
 
