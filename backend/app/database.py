@@ -172,12 +172,14 @@ def init_db() -> None:
         # Link bundled reference audio files if available on disk
         audio_bindings = {
             "Gayatri Mantra": "gayatri_mantra.wav",
+            "Shanti Mantra (Asato Ma)": "asato_ma.wav",
             "Vakratunda Mahakaya": "vakratunda_mahakaya.wav",
             "Bhagavad Gita 2.47": "bhagavad_gita_2_47.wav",
             "Mahamrityunjaya Mantra": "mahamrityunjaya_mantra.wav",
             "Saraswati Vandana": "saraswati_vandana.wav",
             "Guru Brahma Guru Vishnu": "guru_brahma.wav",
             "Bhagavad Gita 2.48": "bhagavad_gita_2_48.wav",
+            "Ganesh Mantra": "ganesh_mantra.wav",
             "Hanuman Chalisa Opening Doha": "hanuman_chalisa_doha.wav",
         }
         for title, filename in audio_bindings.items():

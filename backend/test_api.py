@@ -157,12 +157,14 @@ def main() -> int:
 
         for ref_file in [
             "gayatri_mantra.wav",
+            "asato_ma.wav",
             "vakratunda_mahakaya.wav",
             "bhagavad_gita_2_47.wav",
             "mahamrityunjaya_mantra.wav",
             "saraswati_vandana.wav",
             "guru_brahma.wav",
             "bhagavad_gita_2_48.wav",
+            "ganesh_mantra.wav",
             "hanuman_chalisa_doha.wav",
         ]:
             with urllib.request.urlopen(
