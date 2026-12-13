@@ -1,0 +1,18 @@
+# Python / Backend
+backend/.venv/
+backend/**/__pycache__/
+*.py[cod]
+backend/data/app.db
+backend/data/recordings/
+backend/data/test_audio/
+backend/data/reference_audio/*.ogg
+backend/data/reference_audio/*.mp3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
